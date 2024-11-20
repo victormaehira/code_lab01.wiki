@@ -1,4 +1,4 @@
-# AWS info
+# AWS Cloud Technology and Services
 
 Analytics:
 * Amazon Athena
