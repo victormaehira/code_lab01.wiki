@@ -30,7 +30,7 @@ Cloud Financial Management:
 
 Compute:
 * AWS Batch
-* Amazon EC2
+* **Amazon EC2**
 * AWS Elastic Beanstalk
 * Amazon Lightsail
 * AWS Local Zones
@@ -53,7 +53,7 @@ Database:
 * Amazon DynamoDB
 * Amazon MemoryDB for Redis
 * Amazon Neptune
-* Amazon RDS
+* **Amazon RDS**
 
 Developer Tools: 
 * AWS AppConfig 
@@ -126,7 +126,7 @@ Networking and Content Delivery:
 * Amazon CloudFront
 * AWS Direct Connect
 * AWS Global Accelerator
-* Amazon Route 53
+* **Amazon Route 53**
 * Amazon VPC
 * AWS VPN
 
